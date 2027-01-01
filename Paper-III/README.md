@@ -5,8 +5,7 @@
 - Author: Wen-Lung Feng
 - Manuscript date: January 1, 2027
 - Status: Research manuscript
-
-The manuscript PDF will be placed in this directory once its binary file has been uploaded to the repository.
+- Manuscript PDF: [DSTIUM_Quantum_Mechanics_Alignments.pdf](./DSTIUM_Quantum_Mechanics_Alignments.pdf)
 
 The corresponding Zenodo DOI will be added here when the independent publication record is available.
 
