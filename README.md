@@ -34,7 +34,7 @@ Paper II develops the DSTIUM framework in relation to special relativity, expres
 Paper III extends the preceding framework through an object-oriented compiler approach. It addresses cosmic genesis and matter-state differentiation, quantum phenomena, and the role of the observer interface. Its stated future research directions include structure-evolution and civilization-evolution dynamics.
 
 - Manuscript date: January 1, 2027
-- Repository PDF: to be added under [Paper-III](./Paper-III/) after the binary manuscript file is uploaded.
+- Repository PDF: [DSTIUM_Quantum_Mechanics_Alignments.pdf](./Paper-III/DSTIUM_Quantum_Mechanics_Alignments.pdf)
 - Zenodo record: to be added when a separate record/DOI is available.
 
 ## Research progression
