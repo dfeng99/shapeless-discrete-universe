@@ -1,66 +1,62 @@
-# On the Redundancy of Continuous Spacetime Geometry
+# Discrete, Shapeless & Timeless Information Universe (DSTIUM)
 
-**A Shapeless Model Based on Discrete Planckian Causal Ticks and Shimura Variety Orbit Tunneling**
+**Research series by Wen-Lung Feng**  
+Independent research
 
-**Author:** Wen-Lung Feng  
-**Manuscript date:** Nov. 6, 2026  
-**Status:** Independent research manuscript; speculative theoretical proposal
+This repository is the shared research home for the DSTIUM series. The papers develop the model in stages, from its proposed discrete causal and algebraic foundations, through its special-relativity alignment, to an object-oriented reconstruction of matter states and quantum phenomena.
 
-[**Read or download the full manuscript (PDF)**](./On_the_Redundancy_of_Continuous_Spacetime_Geometry.pdf)
+The manuscripts present a developing theoretical research program. Their proposals should be evaluated as hypotheses; they are not established or experimentally confirmed physics.
 
----
+## Research papers
 
-## Overview
+### Paper I — Foundations
 
-This manuscript explores the hypothesis that continuous spacetime geometry may be a useful macroscopic description rather than a fundamental feature of the universe. It proposes a discrete causal-counting picture and an information-resistance matrix as an alternative conceptual framework for describing gravitational phenomena. It also suggests investigating whether certain high-dimensional algebraic structures, including Shimura varieties and their orbits, could provide a mathematical language for transitions in that framework.
+**On the Redundancy of Continuous Spacetime Geometry: A Shapeless Model Based on Discrete Planckian Causal Ticks and Shimura Variety Orbit Tunneling**
 
-The paper is intended to present a research hypothesis and invite critical examination. Its claims should not be read as established physics or as experimentally verified results.
+Paper I introduces the shapeless, discrete causal framework and explores an information-resistance formulation alongside possible algebraic structures for describing transitions.
 
-For further exploration of this model’s reinterpretation of special relativity, please refer to Part II, the sequel to this paper: 
-Discrete, Shapeless & Timeless Information Universe Model: Relativity as Algebraic Pointer Projections — Special Relativity Alignments [https://doi.org/10.5281/zenodo.24149586](https://doi.org/10.5281/zenodo.24149586).
+- [Read the manuscript PDF in this repository](./On_the_Redundancy_of_Continuous_Spacetime_Geometry.pdf)
+- Zenodo v1.0.0: [10.5281/zenodo.23685626](https://doi.org/10.5281/zenodo.23685626)
+- Zenodo v1.1.0: [10.5281/zenodo.24007199](https://doi.org/10.5281/zenodo.24007199)
 
-## Abstract
+### Paper II — Special Relativity Alignments
 
-The manuscript questions whether continuous geometric spacetime must be treated as ontologically fundamental. It proposes replacing a continuous microscopic time background with discrete causal iterations related to the Planck length and the speed of light, and reframes gravity through an information-resistance matrix governed by an action principle. It further proposes exploring gravitational escape as a possible form of non-continuous modular-orbit transition in a high-dimensional algebraic setting.
+**Discrete, Shapeless & Timeless Information Universe Model: Relativity as Algebraic Pointer Projections — Special Relativity Alignments**
 
-These are conjectural proposals. Establishing their physical validity would require rigorous mathematical formulation, recovery of established results, and testable predictions.
+Paper II develops the DSTIUM framework in relation to special relativity, expressing relativistic descriptions through algebraic pointer projections.
 
-## Research Questions
+- Zenodo: [10.5281/zenodo.24149586](https://doi.org/10.5281/zenodo.24149586)
 
-- Can a discrete causal model describe microscopic dynamics without assuming an external continuous time parameter?
-- Under what conditions could macroscopic time and familiar spacetime geometry emerge from such a model?
-- Can the proposed information-resistance formulation be made mathematically consistent with established gravitational physics?
-- Is there a precise, physically meaningful mapping between the proposed transitions and Shimura-variety orbit structures?
+### Paper III — Quantum Phenomena and Matter-State Architecture
 
-## Update History:
-  - v1.0.0 initial version.
-  - v1.1.0 SageMath sample codes added as Appendix A,B.
-  
-## Manuscript
+**Discrete, Shapeless & Timeless Information Universe: An Object-Oriented Compiler Approach to the Genesis and Annihilation of Matter States and the Quantum Phenomena Explained**
 
-The complete manuscript is available as a PDF:
+Paper III extends the preceding framework through an object-oriented compiler approach. It addresses cosmic genesis and matter-state differentiation, quantum phenomena, and the role of the observer interface. Its stated future research directions include structure-evolution and civilization-evolution dynamics.
 
-**[Download the full paper](./On_the_Redundancy_of_Continuous_Spacetime_Geometry.pdf)**
+- Manuscript date: January 1, 2027
+- Repository PDF: to be added under [Paper-III](./Paper-III/) after the binary manuscript file is uploaded.
+- Zenodo record: to be added when a separate record/DOI is available.
 
-## Citation
+## Research progression
 
-Feng, W.-L. (2026). On the Redundancy of Continuous Spacetime Geometry: A Shapeless Model Based on Discrete Planckian Causal Ticks and Shimura Variety Orbit Tunneling. Zenodo.
-- v1.0.0 https://doi.org/10.5281/zenodo.23685626
-- v1.1.0 https://doi.org/10.5281/zenodo.24007199
+| Paper | Main focus | Role in the series |
+|---|---|---|
+| I | Discrete causal foundations and algebraic structures | Establishes the initial framework |
+| II | Special-relativity alignments | Develops the relativistic correspondence |
+| III | Matter states, quantum phenomena, and observer interface | Extends the framework toward quantum and cosmological questions |
+
+Together, the three papers form the initial DSTIUM trilogy. Later work may develop the micro-level direction of **Structure Evolution Dynamics** and the macro-level direction of **Civilization Evolution Dynamics**.
+
+## Citation and versioning
+
+Each paper is maintained as a distinct scholarly work and should have its own publication record and DOI. This GitHub repository provides a shared source and navigation point for the research series; it does not replace the individual Zenodo records.
+
+When citing a specific paper or version, use the DOI associated with that paper/version rather than citing the repository as a substitute.
 
 ## Feedback
 
-Critical feedback, mathematical scrutiny, and suggestions for possible empirical tests are welcome. The manuscript is a work in progress and should be evaluated as a hypothesis rather than as a confirmed replacement for existing physical theories.
+Critical feedback, mathematical scrutiny, and suggestions for possible empirical tests are welcome. Please distinguish proposed hypotheses from established results when discussing or citing the work.
 
+## Licensing
 
-## Licensing Policy
-
-Copyright © 2026 Wen-Lung Feng. All rights reserved, except for the permissions expressly granted below.
-
-This work is licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.
-
-You may share this work for non-commercial purposes, provided that appropriate credit is given, a link to the license is included, and the work is not modified or adapted for redistribution.
-
-No permission for commercial use or distribution of adapted versions is granted under this license. Uses beyond the scope of this license may require separate permission from the author, subject to applicable law.
-
-License details: https://creativecommons.org/licenses/by-nc-nd/4.0/
+The repository's existing licensing metadata is retained. Please consult the relevant license information and the individual publication record before reusing any manuscript.
