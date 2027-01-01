@@ -35,7 +35,7 @@ Paper III extends the preceding framework through an object-oriented compiler ap
 
 - Manuscript date: January 1, 2027
 - Repository PDF: [DSTIUM_Quantum_Mechanics_Alignments.pdf](./Paper-III/DSTIUM_Quantum_Mechanics_Alignments.pdf)
-- Zenodo record: to be added when a separate record/DOI is available.
+- Zenodo v1.0.0 : [10.5281/zenodo.25870626](https://doi.org/10.5281/zenodo.25870626).
 
 ## Research progression
 
