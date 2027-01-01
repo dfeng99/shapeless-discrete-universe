@@ -6,7 +6,6 @@
 - Manuscript date: January 1, 2027
 - Status: Research manuscript
 - Manuscript PDF: [DSTIUM_Quantum_Mechanics_Alignments.pdf](./DSTIUM_Quantum_Mechanics_Alignments.pdf)
-
-The corresponding Zenodo DOI will be added here when the independent publication record is available.
+- Zenodo DOI: [10.5281/zenodo.25870626](https://doi.org/10.5281/zenodo.25870626)
 
 For the complete series overview, see the [repository README](../README.md).
